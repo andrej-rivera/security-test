@@ -1,0 +1,2 @@
+## Where is the database?!?!?!?!!?
+To keep this project as simple, the database that is currently being used is the h2 database which is implemented in-memory and is great as a test db (it wipes on every run). To actually implement a proper database for this project, simply install the driver for your db (eg: postgresSQL driver for Spring Boot) and then connect it by changing the datasource in the application.yaml file.

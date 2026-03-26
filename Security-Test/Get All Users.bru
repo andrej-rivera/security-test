@@ -1,0 +1,21 @@
+meta {
+  name: Get All Users
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://localhost:8080/allUsers
+  body: none
+  auth: basic
+}
+
+auth:basic {
+  username: admin
+  password: password
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

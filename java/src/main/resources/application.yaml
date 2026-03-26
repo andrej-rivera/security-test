@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: security
+  datasource:
+    url: jdbc:h2:mem:testdb # In-memory H2 database for testing (switch to a proper PostgreSQL db later)
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  h2:
+    console:
+      enabled: true
